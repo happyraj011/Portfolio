@@ -162,11 +162,12 @@ const experience = [
     id: 1,
     name: "Backend Developer Intern",
     company: "Welcro",
-    duration: "Feb 2025 - May 2025",
+    duration: "Feb 2025 - July 2025",
     points: [
-      "Developed a scalable onboarding system for advisors, streamlining the process and improving user activation efficiency.",
-      "Engineered 15+ reusable, modular components with Next.js and Tailwind CSS, optimizing frontend performance and ensuring a consistent UI/UX.",
-      "Implemented a secure authentication system with login and signup functionalities, enhancing data security and user management."
+      "Architected and deployed a scalable advisor onboarding system using Node.js, Express.js, and MongoDB, reducing registration time by 40% and significantly boosting user activation efficiency.",
+      " Spearheaded and delivered the Advisory Offerings and Get Offering modules, enabling seamless service publishing and discovery, driving a 30% increase in advisor engagement and strong feature adoption.",
+      "Integrated Stripe payment gateway with secure REST API workflows and backend validation, increasing payment success rate by 25% and strengthening platform security, reliability, and transaction processing.",
+      "Engineered and optimized 15+ reusable modular UI components using Next.js, TypeScript, and Tailwind CSS, improving frontend performance, accelerating development speed, and ensuring a polished, consistent UI/UX across the application."
     ],
   },
 ]
