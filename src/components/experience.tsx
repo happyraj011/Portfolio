@@ -38,13 +38,17 @@ const Experience = () => {
             {experience.map(
               (exp) =>
                 active === exp.id && (
-                  <Company
-                    key={exp.id}
-                    name={exp.name}
-                    company={exp.company}
-                    duration={exp.duration}
-                    points={exp.points}
-                  />
+                  <div key={exp.id} className="flex flex-col gap-10">
+                    {exp.roles.map((role) => (
+                      <Company
+                        key={role.duration}
+                        name={role.name}
+                        company={exp.company}
+                        duration={role.duration}
+                        points={role.points}
+                      />
+                    ))}
+                  </div>
                 )
             )}
           </div>
